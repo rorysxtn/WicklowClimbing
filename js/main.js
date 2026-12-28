@@ -5,7 +5,7 @@ import { photos } from './photos.js';
 const TOWNS = ['Anywhere', 'Dublin', 'Enniskerry', 'Roundwood', 'Laragh'];
 const $ = (id) => document.getElementById(id);
 const load = async (path) => {
-  const response = await fetch(path);
+  const response = await fetch(path, { cache: 'no-cache' }); // always check for newer data
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
   return response.json();
 };
