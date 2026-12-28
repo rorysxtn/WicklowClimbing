@@ -1,0 +1,156 @@
+[
+ {
+  "id": "featherbeds",
+  "name": "The Featherbeds",
+  "top": 486,
+  "at": [
+   -6.31,
+   53.22
+  ],
+  "pairs": [
+   [
+    "stocking",
+    "ennis"
+   ],
+   [
+    "cruagh",
+    "horner"
+   ]
+  ],
+  "text": "Four climbs, one summit. Stocking Lane and Cruagh join at Killakee. The main Enniskerry road and the Liam Horner join at Glencree."
+ },
+ {
+  "id": "poggio",
+  "name": "The Poggio",
+  "top": 122,
+  "at": [
+   -6.168,
+   53.187
+  ],
+  "pairs": [
+   [
+    "pog_d",
+    "pog_e"
+   ]
+  ],
+  "text": "Short and sharp, and you can hit it from either side. Drawn at a much larger scale than the rest."
+ },
+ {
+  "id": "old-long-hill",
+  "name": "Old Long Hill",
+  "top": 316,
+  "at": [
+   -6.189,
+   53.149
+  ],
+  "pairs": [
+   [
+    "olh_e",
+    "olh_r"
+   ]
+  ],
+  "text": "Steep out of the Dargle valley, then a long rolling run to Roundwood. There is a third way up, from Ballinagee Bridge: 2.8 km at 8%."
+ },
+ {
+  "id": "luggala",
+  "name": "Luggala",
+  "top": 484,
+  "at": [
+   -6.255,
+   53.104
+  ],
+  "pairs": [
+   [
+    "round_lug",
+    "sheep"
+   ]
+  ],
+  "text": "The climb above Lough Tay. The Roundwood side saves nearly all its height for the last three kilometres."
+ },
+ {
+  "id": "sally-gap",
+  "name": "Sally Gap",
+  "top": 495,
+  "at": [
+   -6.312,
+   53.138
+  ],
+  "pairs": [
+   [
+    "sally_ennis",
+    "laragh"
+   ],
+   [
+    "kilbride",
+    "round_sally"
+   ]
+  ],
+  "text": "The crossroads, with a different climb on each arm. Three of the four lose height before the top."
+ },
+ {
+  "id": "wicklow-gap",
+  "name": "Wicklow Gap",
+  "top": 476,
+  "at": [
+   -6.398,
+   53.042
+  ],
+  "pairs": [
+   [
+    "hollywood",
+    "laragh_gap"
+   ]
+  ],
+  "text": "Long and exposed. The Laragh side is the harder one and a regular in the Rás."
+ },
+ {
+  "id": "shay-elliott",
+  "name": "Shay Elliott",
+  "top": 383,
+  "at": [
+   -6.305,
+   52.984
+  ],
+  "pairs": [
+   [
+    "shay_l",
+    "shay_g"
+   ]
+  ],
+  "text": "Named for Shay Elliott, whose monument stands at the top. Glenmalure is the hard side."
+ },
+ {
+  "id": "slieve-maan",
+  "name": "Slieve Maan",
+  "top": 457,
+  "at": [
+   -6.365,
+   52.943
+  ],
+  "pairs": [
+   [
+    "maan_g",
+    "maan_a"
+   ]
+  ],
+  "text": "The next one south on the Military Road, and a fixture of the Wicklow 200."
+ },
+ {
+  "id": "on-their-own",
+  "name": "On their own",
+  "top": null,
+  "at": [
+   -6.284,
+   53.237
+  ],
+  "pairs": [
+   [
+    "pine"
+   ],
+   [
+    "mast"
+   ]
+  ],
+  "text": "These share a summit with nothing else here. Two more to know: Kilgarron Hill out of Enniskerry, 0.65 km at 9.6%, and Cunard from St Ann’s Wells, 3.2 km at 8.3%."
+ }
+]

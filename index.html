@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dublin and Wicklow climbs</title>
+<meta name="description" content="True gradient profiles of the road climbs around Dublin and Wicklow, grouped by the summit they share.">
+<meta property="og:title" content="Dublin and Wicklow climbs">
+<meta property="og:description" content="True gradient profiles of the road climbs around Dublin and Wicklow, grouped by the summit they share.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 28 13 8l6 9 3-4 8 15z' fill='%231a1a1a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#climbs">Skip to the climbs</a>
+<div class="page">
+
+<header class="head">
+<div id="portrait"></div>
+<h1>Dublin and Wicklow climbs</h1>
+</header>
+
+<main id="climbs">
+<section class="columns" id="columns">
+<div class="map" id="map" role="group" aria-label="Sketch map. Select a number to jump to that climb."></div>
+<div class="intro">
+<p>Each drawing is one summit with a road up either side, so you see the whole mountain as you would ride over it. The darker the block, the steeper the road.</p>
+<ul class="key" aria-label="Gradient key">
+<li class="g1">0–3%</li><li class="g2">3–6%</li><li class="g3">6–8%</li><li class="g4">8–10%</li><li class="g5">10%+</li>
+</ul>
+<div class="filters" id="filters" role="group" aria-label="Show climbs starting near"></div>
+</div>
+</section>
+<div id="summits"></div>
+<noscript><p>The climb profiles are drawn with JavaScript. Please turn it on to see them.</p></noscript>
+</main>
+
+<footer>
+<p class="notes">Numbers inside the blocks are the average gradient of that stretch. Numbers under a drawing are kilometres to the top. Profiles come from Garmin ride recordings, matched to published summit heights. Shay Elliott, Slieve Maan and the climbs given only as figures use averages from <a href="https://climbfinder.com/en/ranking?l=695&amp;p=1">Climbfinder</a> and BikeClimbs. The map is a sketch, not for navigation.</p>
+</footer>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
