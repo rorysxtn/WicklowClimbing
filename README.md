@@ -19,8 +19,8 @@ In the repository on GitHub, open **Settings > Pages** and set **Source** to **G
 | To change | Edit |
 |---|---|
 | Summit names, text and which roads meet | `data/summits.json` |
-| Each road's name, figures and profile | `data/roads.json` |
-| Your portrait and two photos | add files to `photos/`, then name them in `js/photos.js` |
+| Each road's name, figures and profile | `data/roads.json` (the name is what the list and captions show) |
+| Your portrait and photos | add files to `photos/`, then name them in `js/photos.js` |
 | Colours, type and spacing | `css/style.css` |
 
 In `summits.json`, each entry in `pairs` is one drawing: the first road climbs from the left, the second from the right. One road on its own is fine.
@@ -30,7 +30,7 @@ In `summits.json`, each entry in `pairs` is one drawing: the first road climbs f
 Shay Elliott and Slieve Maan only have averages so far (`shay_l`, `shay_g`, `maan_g`, `maan_a`). With a GPX that runs from the foot to the summit:
 
 ```
-python3 tools/gpx_to_road.py shay.gpx --id shay_l --name Laragh --via "Military Road" --near Laragh --top 383 --write
+python3 tools/gpx_to_road.py shay.gpx --id shay_l --name "Shay Elliott from Laragh" --via "Military Road" --near Laragh --top 383 --write
 ```
 
 Add `--reverse` if you recorded it going down. Trim the GPX to the climb first, so it doesn't include where you started your ride.

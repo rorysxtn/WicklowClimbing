@@ -8,7 +8,7 @@
 <meta property="og:title" content="Dublin and Wicklow climbs">
 <meta property="og:description" content="True gradient profiles of the road climbs around Dublin and Wicklow, grouped by the summit they share.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 28 13 8l6 9 3-4 8 15z' fill='%231a1a1a'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=dev">
 </head>
 <body>
 <a class="skip" href="#climbs">Skip to the climbs</a>
@@ -20,24 +20,47 @@
 </header>
 
 <main id="climbs">
-<section class="columns" id="columns">
-<div class="map" id="map" role="group" aria-label="Sketch map. Select a number to jump to that climb."></div>
 <div class="intro">
-<p>Each drawing is one summit with a road up either side, so you see the whole mountain as you would ride over it. The darker the block, the steeper the road.</p>
+<p>The road climbs south of Dublin, block by block, grouped by the summit they share.</p>
+<div class="filters" id="filters" role="group" aria-label="Show climbs starting near"></div>
+</div>
+<div class="photos" id="photos"></div>
+
+<section aria-labelledby="h-all">
+<h2 id="h-all">All climbs</h2>
+<div class="overview">
+<div class="map" id="map" role="group" aria-label="Sketch map. Select a number to jump to that summit."></div>
+<div id="list"></div>
+</div>
+</section>
+
+<section aria-labelledby="h-scale">
+<h2 id="h-scale">All on one scale</h2>
+<p>The same summits side by side, from sea level up. An outline means there is only an average for that climb so far.</p>
+<div class="skyline" id="skyline"></div>
+</section>
+
+<section aria-labelledby="h-read">
+<h2 id="h-read">How to read a drawing</h2>
+<div class="howto">
+<div id="example"></div>
+<div>
+<ol class="steps" id="steps"></ol>
 <ul class="key" aria-label="Gradient key">
 <li class="g1">0–3%</li><li class="g2">3–6%</li><li class="g3">6–8%</li><li class="g4">8–10%</li><li class="g5">10%+</li>
 </ul>
-<div class="filters" id="filters" role="group" aria-label="Show climbs starting near"></div>
+</div>
 </div>
 </section>
+
 <div id="summits"></div>
 <noscript><p>The climb profiles are drawn with JavaScript. Please turn it on to see them.</p></noscript>
 </main>
 
 <footer>
-<p class="notes">Numbers inside the blocks are the average gradient of that stretch. Numbers under a drawing are kilometres to the top. Profiles come from Garmin ride recordings, matched to published summit heights. Shay Elliott, Slieve Maan and the climbs given only as figures use averages from <a href="https://climbfinder.com/en/ranking?l=695&amp;p=1">Climbfinder</a> and BikeClimbs. The map is a sketch, not for navigation.</p>
+<p class="notes">Each large drawing fills the width of the page, so compare sizes with the one-scale row near the top. Profiles come from Garmin ride recordings, matched to published summit heights. Shay Elliott, Slieve Maan and the climbs given only as figures use averages from <a href="https://climbfinder.com/en/ranking?l=695&amp;p=1">Climbfinder</a> and BikeClimbs. The map is a sketch, not for navigation.</p>
 </footer>
 </div>
-<script type="module" src="js/main.js"></script>
+<script type="module" src="js/main.js?v=dev"></script>
 </body>
 </html>

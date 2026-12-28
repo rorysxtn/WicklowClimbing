@@ -25,7 +25,11 @@ jobs:
       - name: Check the data files
         run: python3 -m json.tool data/roads.json > /dev/null && python3 -m json.tool data/summits.json > /dev/null
       - name: Collect the site
-        run: mkdir _site && cp -r index.html css js data photos .nojekyll _site/
+        # Stamp each version, so browsers never mix old and new files.
+        run: |
+          mkdir _site
+          cp -r index.html css js data photos .nojekyll _site/
+          sed -i "s/?v=dev/?v=${GITHUB_SHA::8}/g" _site/index.html _site/js/*.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
