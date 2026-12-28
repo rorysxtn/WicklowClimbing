@@ -33,7 +33,7 @@
     "pog_e"
    ]
   ],
-  "text": "Short and sharp, and you can hit it from either side. Drawn at a much larger scale than the rest."
+  "text": "Short and sharp, and you can hit it from either side. Drawn at a much larger scale than the rest. Kilgarron Hill, also out of Enniskerry, is another short one: 0.65 km at 9.6%."
  },
  {
   "id": "old-long-hill",
@@ -136,9 +136,9 @@
   "text": "The next one south on the Military Road, and a fixture of the Wicklow 200."
  },
  {
-  "id": "on-their-own",
-  "name": "On their own",
-  "top": null,
+  "id": "pine-forest-road",
+  "name": "Pine Forest Road",
+  "top": 369,
   "at": [
    -6.284,
    53.237
@@ -146,11 +146,23 @@
   "pairs": [
    [
     "pine"
-   ],
+   ]
+  ],
+  "text": "Leaves the Cruagh road above Rockbrook and climbs over Tibradden, with two steady kilometres at 8 to 9%. For something harder nearby, try Cunard from St Ann’s Wells: 3.2 km at 8.3%."
+ },
+ {
+  "id": "kippure-mast",
+  "name": "Kippure Mast",
+  "top": 747,
+  "at": [
+   -6.331,
+   53.177
+  ],
+  "pairs": [
    [
     "mast"
    ]
   ],
-  "text": "These share a summit with nothing else here. Two more to know: Kilgarron Hill out of Enniskerry, 0.65 km at 9.6%, and Cunard from St Ann’s Wells, 3.2 km at 8.3%."
+  "text": "A dead end to the transmitter mast, and the highest road in this guide. The last kilometre averages more than 10%."
  }
 ]
